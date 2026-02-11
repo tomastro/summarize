@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            width: 350px;
+            padding: 20px;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: #f9fafb;
+            color: #1f2937;
+        }
+
+        h3 {
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 18px;
+            font-weight: 600;
+            color: #111827;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            cursor: pointer;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background-color 0.2s;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        button:disabled {
+            background-color: #9ca3af;
+            cursor: not-allowed;
+        }
+
+        #summary-container {
+            margin-top: 20px;
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+            display: none;
+            /* Hidden by default */
+        }
+
+        #summary {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #374151;
+        }
+
+        #summary ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        #summary li {
+            margin-bottom: 6px;
+        }
+
+        #summary h1,
+        #summary h2,
+        #summary h3 {
+            font-size: 1.1em;
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        #clear-btn {
+            background-color: white;
+            color: #4b5563;
+            border: 1px solid #d1d5db;
+        }
+
+        #clear-btn:hover {
+            background-color: #f3f4f6;
+        }
+
+        .loading {
+            text-align: center;
+            color: #6b7280;
+            font-style: italic;
+            margin-top: 15px;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>
+        <img src="icon.png" width="24" height="24" style="border-radius: 4px;">
+        Gemini Summarizer
+    </h3>
+
+    <button id="summarize-btn" class="summarize">Summarize Page</button>
+    <div id="loading" class="loading">Generating summary...</div>
+
+    <div id="summary-container">
+        <div id="summary"></div>
+        <div class="actions">
+            <button id="clear-btn">Clear</button>
+            <button id="copy-btn">Copy</button>
+        </div>
+    </div>
+
+    <script src="popup.bundle.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+
+> summarize@1.0.0 build
+> webpack
+
+assets by status 271 KiB [1m[32m[cached][39m[22m 6 assets
+runtime modules 670 bytes 3 modules
+cacheable modules 762 KiB
+  modules by path [1m./*.js[39m[22m 4.32 KiB
+    [1m./content.js[39m[22m 233 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1m./script.js[39m[22m 4.09 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m [1m[31m[1 error][39m[22m
+  [1m./src/background.js[39m[22m 1.38 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  [1m./node_modules/@google/genai/dist/web/index.mjs[39m[22m 756 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[31mERROR[39m[22m in [1m./script.js[39m[22m [1m[32m1:0[39m[22m
+[1mModule parse [1m[31mfailed[39m[22m[1m: 'import' and 'export' may appear only with 'sourceType: module' (1:0)
+You may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders
+> import { marked } from 'marked';
+| 
+| document.addEventListener('DOMContentLoaded', function () {[39m[22m
+
+webpack 5.105.1 compiled with [1m[31m1 error[39m[22m in 4807 ms

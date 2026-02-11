@@ -1,0 +1,17 @@
+
+> summarize@1.0.0 build
+> webpack
+
+assets by status 17.9 KiB [1m[32m[cached][39m[22m 6 assets
+[1m./src/background.js[39m[22m 1.87 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m [1m[31m[1 error][39m[22m
+[1m./content.js[39m[22m 233 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+[1m./script.js[39m[22m 2.26 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/background.js[39m[22m [1m[32m1:0[39m[22m
+[1mModule parse [1m[31mfailed[39m[22m[1m: 'import' and 'export' may appear only with 'sourceType: module' (1:0)
+You may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders
+> import { GoogleGenerativeAI } from "@google/generative-ai";
+| 
+| const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);[39m[22m
+
+webpack 5.105.1 compiled with [1m[31m1 error[39m[22m in 584 ms
